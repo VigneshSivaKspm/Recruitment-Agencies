@@ -1,0 +1,33 @@
+.job-card-editorial {
+  background-color: var(--color-pure-white);
+  border: 1px solid var(--color-editorial-border);
+  border-radius: 13px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.job-card-editorial:hover {
+  border-color: var(--color-eucalyptus);
+  box-shadow: 0 12px 30px -14px rgba(48, 36, 59, 0.14);
+  transform: translateY(-2px);
+}
+
+.job-filter-control {
+  min-height: 44px;
+  background-color: var(--color-pure-white);
+  border: 1px solid var(--color-editorial-border);
+  border-radius: 8px;
+  color: var(--color-graphite);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.job-filter-control:focus {
+  outline: none;
+  border-color: var(--color-eucalyptus);
+  box-shadow: 0 0 0 3px rgba(71, 104, 93, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .job-card-editorial:hover {
+    transform: none;
+  }
+}

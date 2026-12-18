@@ -1,0 +1,110 @@
+.btn-primary-eucalyptus {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 24px;
+  border-radius: 9px;
+  background-color: var(--color-eucalyptus);
+  color: var(--color-pure-white);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  letter-spacing: 0.01em;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.22s ease, transform 0.2s ease, box-shadow 0.22s ease;
+}
+
+.btn-primary-eucalyptus:hover {
+  background-color: var(--color-deep-eucalyptus);
+  box-shadow: 0 8px 20px -8px rgba(53, 83, 72, 0.45);
+}
+
+.btn-secondary-editorial {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 22px;
+  border-radius: 8px;
+  background-color: transparent;
+  color: var(--color-aubergine);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border: 1px solid var(--color-editorial-border);
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease;
+}
+
+.btn-secondary-editorial:hover {
+  background-color: var(--color-soft-lilac);
+  border-color: var(--color-aubergine);
+}
+
+.btn-secondary-on-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 22px;
+  border-radius: 8px;
+  background-color: transparent;
+  color: var(--color-pure-white);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border: 1px solid rgba(201, 188, 209, 0.45);
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.22s ease, border-color 0.22s ease;
+}
+
+.btn-secondary-on-dark:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: var(--color-pure-white);
+}
+
+.legendary-one-link {
+  background: var(--legendary-one-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: #22C8F4;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  text-decoration: none;
+  position: relative;
+  display: inline-block;
+  transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+.legendary-one-link:hover {
+  filter: brightness(1.08);
+}
+
+.legendary-one-link:focus-visible {
+  outline: 2px solid #22C8F4;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+@supports not (-webkit-background-clip: text) {
+  .legendary-one-link {
+    background: none;
+    color: #22C8F4;
+    -webkit-text-fill-color: #22C8F4;
+  }
+}
+
+.editorial-panel-radius {
+  border-radius: 16px;
+}
+
+@media (min-width: 1024px) {
+  .editorial-panel-radius {
+    border-radius: 24px;
+  }
+}

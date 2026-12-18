@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "aos/dist/aos.css";
+@import "./styles/theme.css";
+@import "./styles/typography.css";
+@import "./styles/animations.css";
+@import "./styles/jobs.css";
+@import "./styles/components.css";

@@ -1,0 +1,24 @@
+{
+  "name": "leo-talent",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LEO Talent — Human-centred recruitment, staffing and workforce solutions demonstration website",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "aos": "^2.3.4",
+    "lucide-react": "^0.511.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "tailwindcss": "^4.1.0",
+    "vite": "^6.3.0"
+  }
+}
